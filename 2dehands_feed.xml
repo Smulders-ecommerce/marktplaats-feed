@@ -143,8 +143,7 @@
     <admarkt:url>https://www.bol.com/be/nl/p/toolline-kabelmat-180-x-40-cm-kabeldrempel-kabelgoot-buiten-kabelmat-rubber-laadkabel-mat-beschermmat-laadkabel-laadkabel-kabelbrug-voldoet-aan-de-richtlijnen/9300000194284109/</admarkt:url>
     <admarkt:vanityUrl>www.bol.com</admarkt:vanityUrl>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
-    <admarkt:price>3749</admarkt:price>
-    <admarkt:originalPrice>4495</admarkt:originalPrice>
+    <admarkt:price>4495</admarkt:price>
     <admarkt:phoneNumber>0653340194</admarkt:phoneNumber>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Smulders E-commerce</admarkt:sellerName>
@@ -288,7 +287,7 @@
     <admarkt:brand>ToolLine</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
     <admarkt:attributes><admarkt:attribute><admarkt:attributeName>condition</admarkt:attributeName><admarkt:attributeLocale>nl_BE</admarkt:attributeLocale><admarkt:attributeValue>Nieuw</admarkt:attributeValue></admarkt:attribute><admarkt:attribute><admarkt:attributeName>manufacturerTradename</admarkt:attributeName><admarkt:attributeLocale>nl_BE</admarkt:attributeLocale><admarkt:attributeValue>Smulders e-commerce</admarkt:attributeValue></admarkt:attribute><admarkt:attribute><admarkt:attributeName>manufacturerAddress</admarkt:attributeName><admarkt:attributeLocale>nl_BE</admarkt:attributeLocale><admarkt:attributeValue>Carmen 10, 4564EW Sint-Jansteen</admarkt:attributeValue></admarkt:attribute><admarkt:attribute><admarkt:attributeName>manufacturerEmail</admarkt:attributeName><admarkt:attributeLocale>nl_BE</admarkt:attributeLocale><admarkt:attributeValue>info@smuldersecommerce.nl</admarkt:attributeValue></admarkt:attribute><admarkt:attribute><admarkt:attributeName>language</admarkt:attributeName><admarkt:attributeLocale>nl_BE</admarkt:attributeLocale><admarkt:attributeValue>Nederlands</admarkt:attributeValue></admarkt:attribute></admarkt:attributes>
-    <admarkt:shippingOptions><admarkt:shippingOption><admarkt:shippingType>SHIP</admarkt:shippingType><admarkt:cost>0</admarkt:cost><admarkt:time>1d</admarkt:time></admarkt:shippingOption></admarkt:shippingOptions>
+    <admarkt:shippingOptions><admarkt:shippingOption><admarkt:shippingType>SHIP</admarkt:shippingType><admarkt:cost>0</admarkt:cost><admarkt:time>2d-5d</admarkt:time></admarkt:shippingOption></admarkt:shippingOptions>
   </admarkt:ad>
   <admarkt:ad>
     <admarkt:vendorId>8721161813118</admarkt:vendorId>
@@ -486,7 +485,7 @@
     <admarkt:brand>ToolLine</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
     <admarkt:attributes><admarkt:attribute><admarkt:attributeName>condition</admarkt:attributeName><admarkt:attributeLocale>nl_BE</admarkt:attributeLocale><admarkt:attributeValue>Nieuw</admarkt:attributeValue></admarkt:attribute><admarkt:attribute><admarkt:attributeName>manufacturerTradename</admarkt:attributeName><admarkt:attributeLocale>nl_BE</admarkt:attributeLocale><admarkt:attributeValue>Smulders e-commerce</admarkt:attributeValue></admarkt:attribute><admarkt:attribute><admarkt:attributeName>manufacturerAddress</admarkt:attributeName><admarkt:attributeLocale>nl_BE</admarkt:attributeLocale><admarkt:attributeValue>Carmen 10, 4564EW Sint-Jansteen</admarkt:attributeValue></admarkt:attribute><admarkt:attribute><admarkt:attributeName>manufacturerEmail</admarkt:attributeName><admarkt:attributeLocale>nl_BE</admarkt:attributeLocale><admarkt:attributeValue>info@smuldersecommerce.nl</admarkt:attributeValue></admarkt:attribute><admarkt:attribute><admarkt:attributeName>language</admarkt:attributeName><admarkt:attributeLocale>nl_BE</admarkt:attributeLocale><admarkt:attributeValue>Nederlands</admarkt:attributeValue></admarkt:attribute></admarkt:attributes>
-    <admarkt:shippingOptions><admarkt:shippingOption><admarkt:shippingType>SHIP</admarkt:shippingType><admarkt:cost>0</admarkt:cost><admarkt:time>1d</admarkt:time></admarkt:shippingOption></admarkt:shippingOptions>
+    <admarkt:shippingOptions><admarkt:shippingOption><admarkt:shippingType>SHIP</admarkt:shippingType><admarkt:cost>0</admarkt:cost><admarkt:time>2d-5d</admarkt:time></admarkt:shippingOption></admarkt:shippingOptions>
   </admarkt:ad>
   <admarkt:ad>
     <admarkt:vendorId>8721161813019</admarkt:vendorId>
@@ -553,7 +552,7 @@
     <admarkt:brand>ToolLine</admarkt:brand>
     <admarkt:condition>new</admarkt:condition>
     <admarkt:attributes><admarkt:attribute><admarkt:attributeName>condition</admarkt:attributeName><admarkt:attributeLocale>nl_BE</admarkt:attributeLocale><admarkt:attributeValue>Nieuw</admarkt:attributeValue></admarkt:attribute><admarkt:attribute><admarkt:attributeName>manufacturerTradename</admarkt:attributeName><admarkt:attributeLocale>nl_BE</admarkt:attributeLocale><admarkt:attributeValue>Smulders e-commerce</admarkt:attributeValue></admarkt:attribute><admarkt:attribute><admarkt:attributeName>manufacturerAddress</admarkt:attributeName><admarkt:attributeLocale>nl_BE</admarkt:attributeLocale><admarkt:attributeValue>Carmen 10, 4564EW Sint-Jansteen</admarkt:attributeValue></admarkt:attribute><admarkt:attribute><admarkt:attributeName>manufacturerEmail</admarkt:attributeName><admarkt:attributeLocale>nl_BE</admarkt:attributeLocale><admarkt:attributeValue>info@smuldersecommerce.nl</admarkt:attributeValue></admarkt:attribute><admarkt:attribute><admarkt:attributeName>language</admarkt:attributeName><admarkt:attributeLocale>nl_BE</admarkt:attributeLocale><admarkt:attributeValue>Nederlands</admarkt:attributeValue></admarkt:attribute></admarkt:attributes>
-    <admarkt:shippingOptions><admarkt:shippingOption><admarkt:shippingType>SHIP</admarkt:shippingType><admarkt:cost>0</admarkt:cost><admarkt:time>1d</admarkt:time></admarkt:shippingOption></admarkt:shippingOptions>
+    <admarkt:shippingOptions><admarkt:shippingOption><admarkt:shippingType>SHIP</admarkt:shippingType><admarkt:cost>0</admarkt:cost><admarkt:time>2d-5d</admarkt:time></admarkt:shippingOption></admarkt:shippingOptions>
   </admarkt:ad>
   <admarkt:ad>
     <admarkt:vendorId>8721161813057</admarkt:vendorId>
@@ -828,8 +827,7 @@
     <admarkt:url>https://www.bol.com/be/nl/p/toolline-washi-schilderstape-afplaktape-masking-tape-2-rollen-24-mm-x-50-m-uv-bestendig-14-dagen-hittebestendig-100-c/9300000272174439/</admarkt:url>
     <admarkt:vanityUrl>www.bol.com</admarkt:vanityUrl>
     <admarkt:priceType>FIXED_PRICE</admarkt:priceType>
-    <admarkt:price>1016</admarkt:price>
-    <admarkt:originalPrice>1195</admarkt:originalPrice>
+    <admarkt:price>1195</admarkt:price>
     <admarkt:phoneNumber>0653340194</admarkt:phoneNumber>
     <admarkt:emailAdvertiser>true</admarkt:emailAdvertiser>
     <admarkt:sellerName>Smulders E-commerce</admarkt:sellerName>
